@@ -4,7 +4,7 @@
 
 ### Bastián González-Bustamante
 
-![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://raw.githubusercontent.com/Doctorado-UDP/data-mining-2026/refs/heads/main/prediction_challenge/badges/active.svg) ![License](https://raw.githubusercontent.com/Doctorado-UDP/data-mining-2026/refs/heads/main/prediction_challenge/badges/mit.svg)
+![Project Status: Inactive – The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.](https://raw.githubusercontent.com/Doctorado-UDP/data-mining-2026/refs/heads/main/prediction_challenge/badges/inactive.svg) ![License](https://raw.githubusercontent.com/Doctorado-UDP/data-mining-2026/refs/heads/main/prediction_challenge/badges/mit.svg)
 
 > [!NOTE]
 > La licencia MIT aplica al código de esta carpeta. Los datos derivan de la Encuesta Casen 2024 y se distribuyen bajo **CC BY 4.0** (ver [Atribución y licencia](#atribución-y-licencia)).
@@ -129,7 +129,7 @@ Quienes no quieran instalar Python en su computador pueden trabajar en Google Co
 
 ## Leaderboard actualizado
 
-El leaderboard se publicará a partir del lanzamiento del challenge.
+El challenge cerró el lunes 30 de noviembre de 2026 a las 23:59 (hora de Chile).
 
 ### Mejor envío por participante
 

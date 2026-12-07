@@ -3,7 +3,7 @@
 # Este archivo crecerá con las siguientes sesiones a medida que se agreguen notebooks.
 #
 # Rango soportado (la primera celda de cada notebook lo verifica): Python >= 3.11, scikit-learn >= 1.6,
-# pandas >= 2.2, numpy >= 2.0, matplotlib >= 3.9, xgboost >= 2.1, optuna >= 4.0, spacy >= 3.7, nltk >= 3.8, torch >= 2.2, transformers >= 4.45, ollama >= 0.4.
+# pandas >= 2.2, numpy >= 2.0, matplotlib >= 3.9, xgboost >= 2.1, optuna >= 4.0, spacy >= 3.7, nltk >= 3.8, torch >= 2.2, transformers >= 4.45, ollama >= 0.4, openai >= 2.0.
 # Las versiones fijadas abajo son las de la ejecución local, para reproducir exactamente los resultados.
 # Google Colab no usa este archivo: trabaja con sus versiones preinstaladas (octubre de 2026: Python 3.13,
 # scikit-learn 1.6.1, pandas 2.2.3, numpy 2.1.3, matplotlib 3.10.0, xgboost 3.4.1), y la primera celda
@@ -42,6 +42,9 @@ transformers==5.18.0
 # S13 (6_LLM_clasificador.ipynb, solo local): cliente de Python para Ollama.
 # Ollama se instala aparte (https://ollama.com/download) y luego: ollama pull llama3.2
 ollama==0.6.3
+# S13, autoestudio (6b_LLM_API_clasificador.ipynb): cliente de Python para la API de OpenAI.
+# Requiere una clave personal (variable de entorno OPENAI_API_KEY o, en Colab, el secreto del mismo nombre).
+openai==3.65.0
 
 # Jupyter
 jupyter==1.1.1

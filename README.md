@@ -11,7 +11,7 @@ Repositorio Data Mining Doctorado UDP 2026: materiales del curso Minería de Dat
 
 ## Notebooks
 
-Todos los notebooks funcionan igual **en su computador** y en **Google Colab**, salvo `6_LLM_clasificador.ipynb`, que corre solo en su computador (instalación en `refs/transformers_ollama.md`).
+Todos los notebooks funcionan igual **en su computador** y en **Google Colab**, salvo `6_LLM_clasificador.ipynb`, que corre solo en su computador (instalación en `refs/transformers_ollama.md`). `6b_LLM_API_clasificador.ipynb` usa la API de OpenAI y requiere una clave personal, que entrega el profesor.
 
 | Notebook | Sesión | Tema | Colab |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Todos los notebooks funcionan igual **en su computador** y en **Google Colab**, 
 | [`code/4_clasificacion_TADA.ipynb`](code/4_clasificacion_TADA.ipynb) | Sesión 12 · jueves 12 de noviembre | Clasificación de textos: tokenización, palabras vacías, *stemming* y lematización, bolsa de palabras, TF-IDF y n-gramas; Naive Bayes, SVM lineal y regresión logística; validación fuera del dominio | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Doctorado-UDP/data-mining-2026/blob/main/code/4_clasificacion_TADA.ipynb) |
 | [`code/5_BERT_y_semisupervision.ipynb`](code/5_BERT_y_semisupervision.ipynb) | Sesión 13 · jueves 19 de noviembre | BERT y aprendizaje semi-supervisado: modelos tipo BERT ya ajustados para toxicidad, auto-entrenamiento y aprendizaje activo | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Doctorado-UDP/data-mining-2026/blob/main/code/5_BERT_y_semisupervision.ipynb) |
 | [`code/6_LLM_clasificador.ipynb`](code/6_LLM_clasificador.ipynb) | Sesión 13 · jueves 19 de noviembre | Clasificar textos con un LLM local (Ollama y Llama 3.2): *zero-shot*, *few-shot*, cadena de razonamiento, estabilidad del *prompt* y validación contra la codificación humana | Solo en su computador (Ollama) |
+| [`code/6b_LLM_API_clasificador.ipynb`](code/6b_LLM_API_clasificador.ipynb) | Sesión 13 · autoestudio | Clasificar textos con un LLM por API (OpenAI y GPT-6 Luna): las mismas estrategias del notebook 6, con el costo de cada llamada y el presupuesto de la clave personal | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Doctorado-UDP/data-mining-2026/blob/main/code/6b_LLM_API_clasificador.ipynb) |
 
 Los notebooks de las sesiones siguientes se agregarán aquí antes de cada clase.
 
